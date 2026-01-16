@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Butterbil</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Playfair+Display:wght@500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Loading Animation -->
+<div class="loading">
+    <div class="logo brand-font">Butterbil</div>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo brand-font">Butterbil</div>
+    <nav>
+        <a href="#home">
+            <i class="fas fa-home nav-icon"></i>
+            <span>Home</span>
+        </a>
+        <a href="#menu">
+            <i class="fas fa-utensils nav-icon"></i>
+            <span>Menu</span>
+        </a>
+        <a href="#reviews">
+            <i class="fas fa-star nav-icon"></i>
+            <span>Reviews</span>
+        </a>
+        <a href="#order">
+            <i class="fas fa-shopping-bag nav-icon"></i>
+            <span>Order</span>
+        </a>
+        <a href="#contact">
+            <i class="fas fa-envelope nav-icon"></i>
+            <span>Contact</span>
+        </a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="slide home">
+    <div class="home-content">
+        <!-- Animasi Ketik & Hapus "Butterbil" yang baru dengan kursor bergerak -->
+        <div class="typing-container">
+            <div class="typing-wrapper">
+                <h1 class="brand-font typing-text">
+                    <!-- Pisahkan tiap huruf untuk animasi yang lebih presisi -->
+                    <span class="letter">B</span>
+                    <span class="letter">u</span>
+                    <span class="letter">t</span>
+                    <span class="letter">t</span>
+                    <span class="letter">e</span>
+                    <span class="letter">r</span>
+                    <span class="letter">b</span>
+                    <span class="letter">i</span>
+                    <span class="letter">l</span>
+                </h1>
+                <div class="cursor"></div>
+            </div>
+        </div>
+        <p class="tagline">A Slice of Aesthetic</p>
+
+        <!-- Revisi: Jarak teks "From Bil's oven..." lebih jauh dari tagline -->
+        <p class="desc">
+            From Bil's oven to your hands. It's more than just pastries & treats — it's softness, shared with love.
+        </p>
+
+        <a href="#menu" class="scroll-down">
+            <span>scroll to explore</span>
+            <div class="arrow"></div>
+        </a>
+    </div>
+</section>
+
+<!-- OUR MENU -->
+<section id="menu" class="slide menu-preview light">
+    <h2 class="elegant">Our Menu</h2>
+    
+    <p class="menu-description">Freshly baked upon every order.</p>
+
+    <div class="menu-row">
+        <a href="#cheesecake" class="menu-card">
+            <img src="1cheesecake.jpeg" alt="Cheesecake">
+            <h3> Burnt Cheesecake</h3>
+        </a>
+
+        <a href="#floral" class="menu-card">
+            <img src="2floral.jpeg" alt="Floral Burnt Cheesecake">
+            <h3>Floral Burnt Cheesecake</h3>
+        </a>
+
+        <a href="#ketan" class="menu-card">
+            <img src="3bolu.jpeg" alt="Bolu Ketan Item">
+            <h3>Bolu Ketan Item</h3>
+        </a>
+
+        <a href="#tiramisu" class="menu-card">
+            <img src="4tiramisu.jpeg" alt="Classic Tiramisu">
+            <h3>Classic Tiramisu</h3>
+            <span class="new-badge">NEW</span>
+        </a>
+    </div>
+
+    <p class="hint">Click to see detail menu</p>
+</section>
+
+<!-- CHEESECAKE -->
+<section id="cheesecake" class="slide dark">
+    <div class="menu-detail reverse">
+        <img src="1cheesecake.jpeg" class="float frame" alt="Cheesecake">
+
+        <div>
+            <h4 class="brand-center brand-font large-brand">Butterbil</h4>
+            <h2 class="menu-title">BURNT CHEESECAKE</h2>
+
+            <p>
+                A rich and creamy cheesecake made with premium cream cheese,
+                topped with a smooth chocolate hazelnut spread. Perfectly balanced
+                in flavor — sweet, nutty, and deeply indulgent.
+            </p>
+
+            <div class="info">
+                <span class="info-label">Available Sizes:</span>
+                <div class="price-list">
+                    <div class="price-item">
+                        <span>• Personal (Ø 9 cm × 5 cm)</span>
+                        <span class="dots"></span>
+                        <span>Rp 45.000</span>
+                    </div>
+                    <div class="price-item">
+                        <span>• Sharing (Ø 12 cm × 7 cm)</span>
+                        <span class="dots"></span>
+                        <span>Rp 130.000</span>
+                    </div>
+                    <div class="price-item">
+                        <span>• Party (Ø 24 cm × 5 cm)</span>
+                        <span class="dots"></span>
+                        <span>Rp 250.000</span>
+                    </div>
+                </div>
+
+                <span class="info-label">Add-on Decoration:</span>
+                <div class="price-list">
+                    <div class="price-item">
+                        <span>• Personal: +Rp 7.000</span>
+                    </div>
+                    <div class="price-item">
+                        <span>• Sharing & Party: +Rp 9.000</span>
+                    </div>
+                </div>
+                <p class="note">(Includes topper, candle, and note — perfect for birthdays or small celebrations.)</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FLORAL BURNT CHEESECAKE -->
+<section id="floral" class="slide light">
+    <div class="menu-detail">
+        <img src="2floral.jpeg" class="float frame" alt="Floral Burnt Cheesecake">
+
+        <div>
+            <h4 class="brand-center brand-font large-brand">Butterbil</h4>
+            <h2 class="menu-title">FLORAL BURNT CHEESECAKE</h2>
+
+            <p>
+                Our signature burnt cheesecake, finished with delicate edible
+                flowers — a thoughtful alternative to sending both cake and flowers.
+                Rich, creamy, and made for birthdays, graduations, or meaningful gifting.
+            </p>
+
+            <div class="info">
+                <span class="info-label">Available Size:</span>
+                <div class="price-list">
+                    <div class="price-item">
+                        <span>• Sharing (Ø 12 cm × 7 cm)</span>
+                        <span class="dots"></span>
+                        <span>Rp 210.000</span>
+                    </div>
+                </div>
+                <p class="note">(Includes cake topper, candle, and note)</p>
+
+                <span class="info-label">Add-on Decoration:</span>
+                <div class="price-list">
+                    <div class="price-item">
+                        <span>• Custom floral tone</span>
+                        <span class="dots"></span>
+                        <span>Rp 15.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BOLU KETAN ITEM -->
+<section id="ketan" class="slide dark">
+    <div class="menu-detail reverse">
+        <img src="3bolu.jpeg" class="float frame" alt="Bolu Ketan Item">
+
+        <div>
+            <h4 class="brand-center brand-font large-brand">Butterbil</h4>
+            <h2 class="menu-title">BOLU KETAN ITEM</h2>
+
+            <p>
+                A moist and flavorful cake made from black glutinous rice flour,
+                featuring a savory cheese layer inside. A perfect balance of
+                traditional taste and modern comfort.
+            </p>
+
+            <div class="info">
+                <span class="info-label">Available Sizes:</span>
+                <div class="price-list">
+                    <div class="price-item">
+                        <span>• Regular (Ø 12 cm × 7 cm)</span>
+                        <span class="dots"></span>
+                        <span>Rp 50.000</span>
+                    </div>
+                    <div class="price-item">
+                        <span>• Large (Ø 24 cm × 7 cm)</span>
+                        <span class="dots"></span>
+                        <span>Rp 145.000</span>
+                    </div>
+                </div>
+
+                <span class="info-label">Add-on Decoration:</span>
+                <div class="price-list">
+                    <div class="price-item">
+                        <span>• +Rp 9.000</span>
+                    </div>
+                </div>
+                <p class="note">(Includes cake topper, candle, and note available upon request)</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CLASSIC TIRAMISU -->
+<section id="tiramisu" class="slide light">
+    <div class="menu-detail">
+        <img src="4tiramisu.jpeg" class="float frame" alt="Classic Tiramisu">
+
+        <div>
+            <h4 class="brand-center brand-font large-brand">Butterbil</h4>
+            <h2 class="menu-title">CLASSIC TIRAMISU</h2>
+
+            <p>
+                Our signature dessert with soft cake and ladyfingers soaked in authentic coffee, 
+                layered with rich, cheese-forward tiramisu cream, finished with cocoa powder and 
+                served with a smooth vanilla custard drizzle.
+            </p>
+
+            <div class="info">
+                <span class="info-label">Available Size:</span>
+                <div class="price-list">
+                    <div class="price-item">
+                        <span>• 250 g</span>
+                        <span class="dots"></span>
+                        <span>Rp 60.000</span>
+                    </div>
+                </div>
+
+                <span class="info-label">Add-on Decoration:</span>
+                <div class="price-list">
+                    <div class="price-item">
+                        <span>• +Rp 5.000</span>
+                    </div>
+                </div>
+                <p class="note">(Includes candle and card)</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- REVIEWS SECTION -->
+<section id="reviews" class="slide dark reviews-section">
+    <h2 class="elegant">Sweet Testimonials</h2>
+    <p class="reviews-subtitle">Real reviews from our happy customers</p>
+    
+    <div class="reviews-container">
+        <!-- Reviews Grid untuk semua testimoni - 4 KOLOM BERDAMPINGAN -->
+        <div class="reviews-grid">
+            <!-- Burnt Cheesecake Reviews -->
+            <div class="review-category">
+                <h3 class="category-title">
+                    <i class="fas fa-cheese cream-icon"></i>
+                    Burnt Cheesecake
+                </h3>
+                <div class="category-reviews">
+                    <div class="review-item">
+                        <div class="review-text">"Worth the hype! Cheesecake dari Butterbil ini memang seenak itu."</div>
+                        <div class="review-meta">
+                            <span class="reviewer">Haykal</span>
+                            <span class="review-date">27 August 2025</span>
+                        </div>
+                    </div>
+                    <div class="review-item">
+                        <div class="review-text">"Gua pecinta keju guys, jujur enak banget, melting, creamy, padet."</div>
+                        <div class="review-meta">
+                            <span class="reviewer">Archie</span>
+                            <span class="review-date">8 November 2025</span>
+                        </div>
+                    </div>
+                    <div class="review-item">
+                        <div class="review-text">"Oh iya, melting banget, enak banget, enak banget, enak banget dan lembut banget loh. Fyi, ini ngga terlalu manis, pas."</div>
+                        <div class="review-meta">
+                            <span class="reviewer">Ihsan</span>
+                            <span class="review-date">8 November 2025</span>
+                        </div>
+                    </div>
+                    <div class="review-item">
+                        <div class="review-text">"MaasyaaAllah kuenya enak bangeeettt"</div>
+                        <div class="review-meta">
+                            <span class="reviewer">Dr. Nina Cassandra, M.Pd.</span>
+                            <span class="review-date">17 November 2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Floral Burnt Cheesecake Reviews - IKON BUNGA -->
+            <div class="review-category">
+                <h3 class="category-title">
+                    <i class="fas fa-spa cream-icon"></i>
+                    Floral Burnt Cheesecake
+                </h3>
+                <div class="category-reviews">
+                    <div class="review-item">
+                        <div class="review-text">"Terharu karena cantik banget, perpaduan bunga dan kuenya cocok jujur karena makan cheesecakenya jadi wangi wangi, ngasih tekstur di kue yg melted dimulut."</div>
+                        <div class="review-meta">
+                            <span class="reviewer">Via</span>
+                            <span class="review-date">21 December 2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Bolu Ketan Item Reviews -->
+            <div class="review-category">
+                <h3 class="category-title">
+                    <i class="fas fa-birthday-cake cream-icon"></i>
+                    Bolu Ketan Item
+                </h3>
+                <div class="category-reviews">
+                    <div class="review-item">
+                        <div class="review-text">"Yummyyy enakkk binggoww fix no debat. Manisnya pas nggak yang over. Must try and buy."</div>
+                        <div class="review-meta">
+                            <span class="reviewer">Diana</span>
+                            <span class="review-date">27 August 2025</span>
+                        </div>
+                    </div>
+                    <div class="review-item">
+                        <div class="review-text">"Seenak itu ternyata buat gw yang nggak terlalu suka keju."</div>
+                        <div class="review-meta">
+                            <span class="reviewer">Sabil</span>
+                            <span class="review-date">9 November 2025</span>
+                        </div>
+                    </div>
+                    <div class="review-item">
+                        <div class="review-text">"Order kemarin buat hari ini masih oke banget dan di microwave jadi makin lumer. Approve. Enak banget."</div>
+                        <div class="review-meta">
+                            <span class="reviewer">Hibban</span>
+                            <span class="review-date">10 November 2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- TIRAMISU REVIEWS -->
+            <div class="review-category">
+                <h3 class="category-title">
+                    <i class="fas fa-coffee cream-icon"></i>
+                    Classic Tiramisu
+                </h3>
+                <div class="category-reviews">
+                    <div class="review-item">
+                        <div class="review-text">"At first it might seem a little too sweet, but it actually feels perfectly balanced. So happy I got to try Butterbil's new tiramisu."</div>
+                        <div class="review-meta">
+                            <span class="reviewer">Cindy</span>
+                            <span class="review-date">3 January 2026</span>
+                        </div>
+                    </div>
+                    <div class="review-item">
+                        <div class="review-text">"Premium banget rasanyaaa. Kenapasi enak-enak semuaaa."</div>
+                        <div class="review-meta">
+                            <span class="reviewer">Shofa</span>
+                            <span class="review-date">6 January 2026</span>
+                        </div>
+                    </div>
+                    <div class="review-item">
+                        <div class="review-text">"Overall sukaaa banget sama perpaduan kopi dan krimnya. Rasanya tuh blend banget, pas buat orang yang suka pahitnya kopi maupun yang kurang suka pahitnya kopi."</div>
+                        <div class="review-meta">
+                            <span class="reviewer">Jasmine</span>
+                            <span class="review-date">9 January 2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- KREASI BARU YANG LEBIH MENARIK - IG REVIEW HIGHLIGHT -->
+        <div class="ig-review-highlight">
+            <!-- Bagian kiri - Konten -->
+            <div class="ig-review-content">
+                <div class="ig-review-header">
+                    <div class="ig-review-icon-circle">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <div class="ig-review-title-wrapper">
+                        <h3 class="ig-review-title">More Sweet Stories</h3>
+                        <p class="ig-review-subtitle">on Instagram</p>
+                    </div>
+                </div>
+                
+                <div class="ig-review-stats">
+                    <div class="ig-review-stat">
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label">Customer Reviews</div>
+                    </div>
+                    <div class="ig-review-stat">
+                        <div class="stat-number">4.9★</div>
+                        <div class="stat-label">Average Rating</div>
+                    </div>
+                </div>
+                
+                <div class="ig-review-features">
+                    <div class="ig-feature">
+                        <i class="fas fa-heart"></i>
+                        <span>Real customer moments</span>
+                    </div>
+                    <div class="ig-feature">
+                        <i class="fas fa-camera"></i>
+                        <span>Photo & video reviews</span>
+                    </div>
+                    <div class="ig-feature">
+                        <i class="fas fa-comments"></i>
+                        <span>Interactive community</span>
+                    </div>
+                </div>
+                
+                <div class="ig-review-cta">
+                    <p class="ig-review-cta-text">Join our sweet community and see why everyone's talking about Butterbil!</p>
+                    <a href="https://instagram.com/butterbil.id" target="_blank" class="ig-review-btn">
+                        <div class="ig-review-btn-content">
+                            <i class="fab fa-instagram"></i>
+                            <div class="ig-review-btn-text">
+                                <span class="btn-main">Explore More Reviews</span>
+                                <span class="btn-sub">@butterbil.id</span>
+                            </div>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Bagian kanan - Mockup Instagram -->
+            <div class="ig-review-mockup">
+                <div class="instagram-mockup">
+                    <div class="mockup-header">
+                        <div class="mockup-profile">
+                            <div class="mockup-avatar">
+                                <i class="fas fa-crown"></i>
+                            </div>
+                            <div class="mockup-user">
+                                <span class="mockup-username">butterbil.id</span>
+                                <span class="mockup-location">Jakarta, Indonesia</span>
+                            </div>
+                        </div>
+                        <i class="fas fa-ellipsis-h mockup-menu"></i>
+                    </div>
+                    
+                    <div class="mockup-image">
+                        <div class="mockup-image-content">
+                            <i class="fas fa-heart mockup-like"></i>
+                            <span class="mockup-caption">"Best cake ever! 🍰💛 #ButterbilMoments"</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mockup-actions">
+                        <div class="mockup-action-icons">
+                            <i class="far fa-heart"></i>
+                            <i class="far fa-comment"></i>
+                            <i class="far fa-paper-plane"></i>
+                            <i class="far fa-bookmark"></i>
+                        </div>
+                        <div class="mockup-likes">Liked by <strong>sweettooth_foodie</strong> and 245 others</div>
+                        <div class="mockup-caption-full">
+                            <strong>butterbil.id</strong> Thank you for sharing your sweet moment with us! ❤️ Your support means everything. #Butterbil #CustomerLove
+                        </div>
+                        <div class="mockup-view-comments">View all 38 comments</div>
+                        <div class="mockup-time">2 HOURS AGO</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ORDER SECTION -->
+<section id="order" class="slide order-section">
+    <div class="order-container">
+        <h2 class="elegant">Order Information</h2>
+        <p class="order-description">Everything you need to know about ordering our delicious treats</p>
+        
+        <!-- Order Dropdowns -->
+        <div class="order-dropdowns">
+            <!-- How to Order Dropdown -->
+            <div class="dropdown">
+                <div class="dropdown-toggle" onclick="toggleDropdown(this)">
+                    <i class="fas fa-shopping-cart dropdown-icon-left"></i>
+                    <span class="dropdown-label">How to Order</span>
+                    <i class="fas fa-chevron-down dropdown-icon-right dropdown-arrow"></i>
+                </div>
+                <div class="dropdown-content">
+                    <div class="order-step">
+                        <div class="step-number">1.</div>
+                        <div class="step-text">
+                            <p><strong>Send a DM to</strong> <a href="https://instagram.com/butterbil.id" target="_blank" class="instagram-link">@butterbil.id</a></p>
+                        </div>
+                    </div>
+                    <div class="order-step">
+                        <div class="step-number">2.</div>
+                        <div class="step-text">
+                            <p><strong>Confirm</strong> your desired product, size, and date</p>
+                        </div>
+                    </div>
+                    <div class="order-step">
+                        <div class="step-number">3.</div>
+                        <div class="step-text">
+                            <p><strong>Full payment</strong> in advance to secure your order</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Payment Dropdown -->
+            <div class="dropdown">
+                <div class="dropdown-toggle" onclick="toggleDropdown(this)">
+                    <i class="fas fa-credit-card dropdown-icon-left"></i>
+                    <span class="dropdown-label">Payment</span>
+                    <i class="fas fa-chevron-down dropdown-icon-right dropdown-arrow"></i>
+                </div>
+                <div class="dropdown-content">
+                    <p class="bank-transfer-title"><strong>Bank Transfer to:</strong></p>
+                    <div class="bank-details-box">
+                        <p><strong>N***** S*******</strong></p>
+                        <p>Bank Mandiri: 60011504333</p>
+                    </div>
+                    <p class="payment-note">Full payment required upon order confirmation</p>
+                </div>
+            </div>
+            
+            <!-- Pickup & Delivery Dropdown -->
+            <div class="dropdown">
+                <div class="dropdown-toggle" onclick="toggleDropdown(this)">
+                    <i class="fas fa-truck dropdown-icon-left"></i>
+                    <span class="dropdown-label">Pickup & Delivery</span>
+                    <i class="fas fa-chevron-down dropdown-icon-right dropdown-arrow"></i>
+                </div>
+                <div class="dropdown-content">
+                    <!-- Pickup Location -->
+                    <div class="pickup-location-box">
+                        <p class="location-title"><strong>Pickup Location:</strong></p>
+                        <div class="location-details">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Otista, East Jakarta</span>
+                        </div>
+                    </div>
+                    
+                    <p class="delivery-title"><strong>Delivery Options:</strong></p>
+                    <div class="delivery-options-grid">
+                        <div class="delivery-option-card">
+                            <i class="fas fa-motorcycle"></i>
+                            <span>Gojek / Grab</span>
+                        </div>
+                        <div class="delivery-option-card">
+                            <i class="fas fa-bolt"></i>
+                            <span>Shopee Instant</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="slide dark contact-section">
+    <h2 class="elegant">Let's Connect</h2>
+    <p class="contact-desc">For orders and inquiries, find us on Instagram</p>
+    
+    <!-- Animasi Floating Icons -->
+    <div class="floating-icons">
+        <i class="fas fa-heart floating-icon"></i>
+        <i class="fas fa-star floating-icon"></i>
+        <i class="fas fa-cake floating-icon"></i>
+        <i class="fas fa-cheese floating-icon"></i>
+        <i class="fas fa-coffee floating-icon"></i>
+    </div>
+    
+    <div class="contact-buttons">
+        <a href="https://instagram.com/butterbil.id" target="_blank" class="contact-btn instagram">
+            <div class="instagram-gradient-overlay"></div>
+            <i class="fab fa-instagram"></i>
+            <div class="contact-btn-text">
+                <span class="label">Follow & DM us</span>
+                <span class="number">@butterbil.id</span>
+            </div>
+            <i class="fas fa-arrow-right arrow-icon"></i>
+        </a>
+    </div>
+
+    <!-- Animated Hearts -->
+    <div class="animated-hearts">
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+    </div>
+
+    <p class="footer-note brand-font">From our oven, with love.</p>
+</section>
+
+<!-- Pop-up Tempted to Taste -->
+<div class="popup-overlay" id="popup">
+    <div class="popup-heart">💛</div>
+    <h3 class="popup-title">Tempted to Taste?</h3>
+    <p class="popup-text">Scroll down to place your order and experience the magic!</p>
+    <a href="#order" class="popup-button primary" onclick="closePopup()">Order Now</a>
+    <button class="popup-button secondary" onclick="closePopup()">Continue Browsing</button>
+</div>
+
+<script>
+function toggleDropdown(element) {
+    const dropdown = element.parentElement;
+    const content = dropdown.querySelector('.dropdown-content');
+    const arrow = dropdown.querySelector('.dropdown-arrow');
+    
+    const allDropdowns = document.querySelectorAll('.dropdown');
+    allDropdowns.forEach(item => {
+        if (item !== dropdown && item.classList.contains('active')) {
+            item.classList.remove('active');
+            const otherContent = item.querySelector('.dropdown-content');
+            const otherArrow = item.querySelector('.dropdown-arrow');
+            otherContent.style.maxHeight = '0';
+            otherContent.style.opacity = '0';
+            otherContent.style.padding = '0';
+            otherArrow.classList.remove('rotated');
+        }
+    });
+    
+    dropdown.classList.toggle('active');
+    
+    if (dropdown.classList.contains('active')) {
+        content.style.maxHeight = '800px';
+        content.style.opacity = '1';
+        content.style.padding = '25px';
+        arrow.classList.add('rotated');
+    } else {
+        content.style.maxHeight = '0';
+        content.style.opacity = '0';
+        content.style.padding = '0';
+        arrow.classList.remove('rotated');
+    }
+}
+
+document.addEventListener('click', function(event) {
+    const dropdowns = document.querySelectorAll('.dropdown');
+    dropdowns.forEach(dropdown => {
+        if (!dropdown.contains(event.target)) {
+            dropdown.classList.remove('active');
+            const content = dropdown.querySelector('.dropdown-content');
+            const arrow = dropdown.querySelector('.dropdown-arrow');
+            content.style.maxHeight = '0';
+            content.style.opacity = '0';
+            content.style.padding = '0';
+            arrow.classList.remove('rotated');
+        }
+    });
+});
+
+// ===== TYPING ANIMATION - LEBIH SMOOTH =====
+document.addEventListener('DOMContentLoaded', function() {
+    class TypingAnimation {
+        constructor() {
+            this.letters = document.querySelectorAll('.typing-text .letter');
+            this.cursor = document.querySelector('.cursor');
+            this.typingText = document.querySelector('.typing-text');
+            this.currentIndex = 0;
+            this.isTyping = true;
+            this.typingSpeed = 120; // ms per huruf (lebih cepat = lebih smooth)
+            this.deletingSpeed = 80; // ms per huruf saat menghapus
+            this.pauseBeforeDelete = 2000; // jeda sebelum mulai menghapus
+            this.pauseBeforeRestart = 1000; // jeda sebelum mengulang
+            
+            this.init();
+        }
+
+        init() {
+            // Set semua huruf invisible di awal
+            this.letters.forEach(letter => {
+                letter.style.opacity = '0';
+            });
+            
+            // Mulai animasi typing
+            setTimeout(() => {
+                this.startTyping();
+            }, 500);
+        }
+
+        updateCursorPosition() {
+            let position = 0;
+            
+            // Hitung posisi kursor berdasarkan huruf yang sudah muncul
+            for (let i = 0; i < this.currentIndex; i++) {
+                if (this.letters[i].style.opacity === '1') {
+                    position += this.letters[i].offsetWidth;
+                }
+            }
+            
+            this.cursor.style.left = position + 'px';
+        }
+
+        typeNextLetter() {
+            if (this.currentIndex < this.letters.length) {
+                const letter = this.letters[this.currentIndex];
+                letter.classList.add('typing');
+                letter.style.opacity = '1';
+                
+                this.currentIndex++;
+                this.updateCursorPosition();
+                
+                setTimeout(() => {
+                    this.typeNextLetter();
+                }, this.typingSpeed);
+            } else {
+                // Selesai mengetik, jeda sebentar lalu mulai menghapus
+                setTimeout(() => {
+                    this.startDeleting();
+                }, this.pauseBeforeDelete);
+            }
+        }
+
+        startTyping() {
+            this.isTyping = true;
+            this.currentIndex = 0;
+            
+            // Reset semua huruf
+            this.letters.forEach(letter => {
+                letter.classList.remove('typing', 'deleting');
+                letter.style.opacity = '0';
+            });
+            
+            this.updateCursorPosition();
+            this.typeNextLetter();
+        }
+
+        deleteNextLetter() {
+            if (this.currentIndex > 0) {
+                this.currentIndex--;
+                const letter = this.letters[this.currentIndex];
+                
+                letter.classList.remove('typing');
+                letter.classList.add('deleting');
+                
+                setTimeout(() => {
+                    letter.style.opacity = '0';
+                    this.updateCursorPosition();
+                    
+                    setTimeout(() => {
+                        this.deleteNextLetter();
+                    }, this.deletingSpeed);
+                }, 50);
+            } else {
+                // Selesai menghapus, jeda sebentar lalu mulai lagi dari awal
+                setTimeout(() => {
+                    this.startTyping();
+                }, this.pauseBeforeRestart);
+            }
+        }
+
+        startDeleting() {
+            this.isTyping = false;
+            this.deleteNextLetter();
+        }
+    }
+
+    // Jalankan animasi typing
+    new TypingAnimation();
+    
+    // Optional: Restart animasi saat klik pada logo
+    const logo = document.querySelector('.logo');
+    if (logo) {
+        logo.addEventListener('click', function() {
+            const letters = document.querySelectorAll('.typing-text .letter');
+            letters.forEach(letter => {
+                letter.style.animation = 'none';
+                letter.offsetHeight;
+                letter.style.animation = null;
+            });
+        });
+    }
+});
+
+// ===== POP-UP FUNCTIONALITY =====
+const popup = document.getElementById('popup');
+let popupShown = false;
+
+function closePopup() {
+    popup.classList.remove('show');
+    popupShown = true; // Tandai bahwa popup sudah ditutup manual
+}
+
+// Deteksi scroll untuk menampilkan popup saat di slide reviews
+window.addEventListener('scroll', () => {
+    // Jika popup sudah ditutup manual, jangan tampilkan lagi
+    if (popupShown) return;
+
+    // Cari posisi section reviews
+    const reviewsSection = document.getElementById('reviews');
+    
+    if (reviewsSection) {
+        const reviewsTop = reviewsSection.offsetTop;
+        const reviewsBottom = reviewsTop + reviewsSection.offsetHeight;
+        const scrollPosition = window.scrollY + window.innerHeight;
+        const currentScroll = window.scrollY;
+        
+        // Tampilkan popup ketika user scroll di area reviews
+        if (currentScroll + window.innerHeight/2 >= reviewsTop && currentScroll <= reviewsBottom) {
+            popup.classList.add('show');
+        } else {
+            popup.classList.remove('show');
+        }
+    }
+});
+
+// Reset popup saat refresh halaman
+window.addEventListener('load', () => {
+    popupShown = false;
+    popup.classList.remove('show');
+});
+</script>
+
+</body>
+</html>
